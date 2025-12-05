@@ -1,0 +1,393 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar Wrapper */
+.navbar {
+    width: 100%;
+    background: #ffffff;
+    border-bottom: 1px solid #eee;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0.75rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo */
+.nav-logo {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #222;
+    text-decoration: none;
+}
+
+/* Menu Default Layout (Desktop) */
+.nav-menu {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #222;
+    font-size: 1rem;
+    transition: 0.3s ease;
+}
+
+.nav-menu a:hover {
+    color: #007bff;
+}
+
+/* Hamburger Button (Hidden on Desktop) */
+.nav-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.bar {
+    width: 22px;
+    height: 2px;
+    background: #222;
+    transition: 0.3s ease;
+}
+
+/* ======================
+   Mobile Styles
+====================== */
+@media (max-width: 768px) {
+
+    .nav-toggle {
+        display: flex;
+    }
+
+    .nav-menu {
+        position: absolute;
+        top: 65px;
+        right: 1rem;
+        background: #fff;
+        width: 200px;
+        flex-direction: column;
+        padding: 1rem;
+        border: 1px solid #eee;
+        border-radius: 6px;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+
+        /* Hidden by default */
+        display: none;
+    }
+
+    .nav-menu.show {
+        display: flex;
+    }
+}
+
+.hero {
+    width: 100%;
+    padding: 3rem 1.5rem;
+    background: #f8f9fa;
+}
+
+.hero-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+/* Left Text Area */
+.hero-text h1 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 1rem;
+}
+
+.hero-text p {
+    font-size: 1.05rem;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+/* CTA Button */
+.hero-btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background: #007bff;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.hero-btn:hover {
+   background: #005fcc;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0, 123, 255, 0.3);
+}
+
+
+/* Right Image */
+.hero-image img {
+    width: 100%;
+    max-width: 480px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* ---------- Mobile Responsive Styles ---------- */
+
+@media (max-width: 768px) {
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+
+    .hero-image img {
+        max-width: 100%;
+    }
+}
+
+.features {
+    width: 100%;
+    padding: 3rem 1.5rem;
+    background: #ffffff;
+}
+
+.features-container {
+    max-width: 1200px;
+    margin: auto;
+
+    /* Mobile-first: stack items */
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Feature Card */
+.feature-card {
+    padding: 2rem;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    background: #fafafa;
+    transition: 0.3s ease;
+}
+
+.feature-card:hover {
+    box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+}
+
+/* Icon */
+.feature-icon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+/* Title */
+.feature-card h3 {
+    font-size: 1.25rem;
+    color: #222;
+    margin-bottom: 0.5rem;
+}
+
+/* Description */
+.feature-card p {
+    color: #555;
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+/* ---------- Responsive (Tablet & Desktop) ---------- */
+
+@media (min-width: 640px) {
+    .features-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+}
+
+@media (min-width: 992px) {
+    .features-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.contact {
+    width: 100%;
+    padding: 3rem 1.5rem;
+    background: #f8f9fa;
+}
+
+.contact-container {
+    max-width: 700px;
+    margin: auto;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 2rem;
+    color: #222;
+    margin-bottom: 0.5rem;
+}
+
+.contact-subtext {
+    color: #555;
+    font-size: 1rem;
+    margin-bottom: 2rem;
+}
+
+/* Contact Form */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+/* Form Group */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+}
+
+label {
+    font-size: 0.95rem;
+    margin-bottom: 0.3rem;
+    color: #333;
+}
+
+/* Inputs */
+input, textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #007bff;
+}
+
+/* CTA Button */
+.contact-btn {
+    padding: 0.9rem 1.5rem;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    font-size: 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background: #0064d4;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (min-width: 768px) {
+    .contact-form {
+        padding: 0 1rem;
+    }
+}
+
+.footer {
+    width: 100%;
+    background: #111;
+    color: #fff;
+    padding: 2.5rem 1.5rem;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+/* Logo */
+.footer-logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+/* Quick Links */
+.footer-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #007bff;
+}
+
+/* Social Icons */
+.footer-social {
+    display: flex;
+    gap: 1rem;
+    font-size: 1.3rem;
+}
+
+.footer-social a {
+    color: #ddd;
+    transition: 0.3s ease;
+    text-decoration: none;
+}
+
+.footer-social a:hover {
+    color: #007bff;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (min-width: 768px) {
+    .footer-container {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+    }
+}
